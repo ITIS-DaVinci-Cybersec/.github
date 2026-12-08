@@ -7,7 +7,7 @@ school in Parma, Italy.
 Our students (aged 14–19) learn cybersecurity through hands-on activities and
 take part in national and international CTF (Capture The Flag) competitions.
 
-🌐 Project website: https://codevinci.itis.pr.it
+🌐 Project website: https://codevinci.it
 
 ## What you will find here
 
